@@ -1,0 +1,6 @@
+# Work supervisor rows. The entry id doubles as the Settings namespace, so the
+# settings page reads and writes this row's live (volatile) fields.
+- insert:
+    - id: work-supervisor
+      name: dsh-work-supervisor
+      config: {}

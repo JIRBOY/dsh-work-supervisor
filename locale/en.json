@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Work supervisor",
+    "description": "Checks the lead agent on a fixed interval and reminds it to continue while it is idle with unfinished todos or an active goal. Settings → Work supervisor sets the interval, the task text, the reminder budget, and the cool-down. Agents that are working, and sessions with nothing pending, are never woken."
+  }
+}
